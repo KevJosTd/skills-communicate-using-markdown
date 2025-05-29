@@ -4,3 +4,8 @@
 ```pyhton
 print("Hello GIT HUB!!");
 ```
+- [ ] Studying GIT
+- [ ] Studyng GIT HUB
+- [ ] Practice both of them
+- [ ] Finish the curse on Microsoft Learn
+- [ ] Approve the certification
